@@ -9,3 +9,4 @@
 <img width="1184" height="705" alt="image" src="https://github.com/user-attachments/assets/706a334b-ac2d-4732-84c2-2453df38c18a" />
 
 
+# [Назад](https://github.com/KJrTT/SupplyRegion/wiki)
